@@ -1,5 +1,6 @@
 {
   "properties": {
+    "formatMarkdownCodeFences": { "type": "boolean", "title": "Format fenced code with the host when supported", "default": true },
     "wrapText": { "type": "boolean", "title": "Wrap long paragraphs", "default": true },
     "wrapBlockquotes": { "type": "boolean", "title": "Wrap text in block quotes", "default": true },
     "keepLineBreaks": { "type": "boolean", "title": "Keep existing line breaks in paragraphs", "default": true },

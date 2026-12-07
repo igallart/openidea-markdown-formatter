@@ -1,7 +1,7 @@
 # Community distribution of the OpenIDEA Markdown formatter.
 id = "igallart.markdown-formatter"
 name = "Markdown Formatter"
-version = "0.1.0"
+version = "0.1.1"
 description = "Standalone Markdown formatter modeled on PyCharm's Markdown style. Formats headings, lists, block quotes and tables without running PyCharm."
 authors = ["Isaac Gallart Bochons", "OpenIDEA contributors"]
 homepage = "https://github.com/igallart/openidea-markdown-formatter"

@@ -4,7 +4,7 @@ A standalone Markdown formatter modeled on PyCharm's Markdown style. Use **Refor
 
 ## Install and try it
 
-1. Download `igallart.markdown-formatter-0.1.0.oiplugin` from [v0.1.0](https://github.com/igallart/openidea-markdown-formatter/releases/tag/v0.1.0).
+1. Download `igallart.markdown-formatter-0.1.1.oiplugin` from [v0.1.1](https://github.com/igallart/openidea-markdown-formatter/releases/tag/v0.1.1).
 2. In **Settings › Plugins**, open the gear menu, choose **Install Plugin from Package File…**, and select the downloaded file. Choose **Markdown Formatter** as the formatter for Markdown.
 3. In a `.md` file, type a heading with three spaces after `#` and run **Reformat Code**. With default settings, `#   Heading` becomes `# Heading`. Plugin settings also let you preserve or normalize list markers and choose aligned, compact, or tight tables.
 
@@ -12,7 +12,7 @@ A standalone Markdown formatter modeled on PyCharm's Markdown style. Use **Refor
 
 - **Plugin API:** `^1.21`; built with the `1.21.0` SDK from OpenIDEA `v0.1.58`. This is a plugin API version, not the desktop app version.
 - The plugin alone does **not** format the contents of Python fences, dispatch a reformat to the fence under the caret, or implement formatter-off regions. Wrapping at the project's effective right margin needs a host that supplies the margin; on `v0.1.58` no width is supplied, so the formatter does not hard-wrap to the project's column.
-- [OpenIDEA #8310](https://github.com/l0ng-ai/openidea/pull/8310) contains separate host/editor changes for that behavior. The proposed fence integration at the source revision targets the original `openidea.markdown-formatter` ID, **not** this community ID. Installing this package does not install those changes. No claim of byte-for-byte PyCharm parity is made.
+- [OpenIDEA #8310](https://github.com/l0ng-ai/openidea/pull/8310) contains separate host/editor changes for that behavior. This plugin opts into the proposed host feature through its `formatMarkdownCodeFences` setting (on by default). A compatible host can format supported fenced code in trusted projects; turn the setting off to leave fence bodies alone. Installing this package does not install the proposed host changes. No claim of byte-for-byte PyCharm parity is made.
 - **No requested capabilities.** The formatting provider receives document text, reads its own settings, and returns text edits. It requests no network, process, or filesystem access.
 
 ## Build and test
