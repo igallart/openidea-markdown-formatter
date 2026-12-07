@@ -1,0 +1,18 @@
+# Community distribution of the OpenIDEA Markdown formatter.
+id = "igallart.markdown-formatter"
+name = "Markdown Formatter"
+version = "0.1.0"
+description = "Standalone Markdown formatter modeled on PyCharm's Markdown style. Formats headings, lists, block quotes and tables without running PyCharm."
+authors = ["Isaac Gallart Bochons", "OpenIDEA contributors"]
+homepage = "https://github.com/igallart/openidea-markdown-formatter"
+categories = ["languages"]
+license = "Apache-2.0"
+engines.openidea = "^1.21"
+wasm = "dist/plugin.wasm"
+
+[[contributes.providers]]
+kinds = ["formatting"]
+languages = ["markdown"]
+
+[contributes.settings]
+schema = "settings.schema.json"

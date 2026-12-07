@@ -1,0 +1,25 @@
+[package]
+name = "openidea-plugin-markdown-formatter"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "Apache-2.0"
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Standalone distribution: use the immutable OpenIDEA v0.1.58 SDK.
+openidea-plugin = { git = "https://github.com/l0ng-ai/openidea.git", rev = "df1af844087375e459b6cfb366c10e3e76ee990c" }
+pulldown-cmark = { version = "0.13", default-features = false }
+similar = "2"
+unicode-width = "0.2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+codegen-units = 1
+panic = "abort"
